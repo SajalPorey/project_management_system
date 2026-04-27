@@ -1,0 +1,36 @@
+{
+  "name": "epms-backend",
+  "version": "1.0.0",
+  "description": "Enterprise Project Management System - Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:schema": "mysql -u root dbms_project < ../sql/schema.sql",
+    "db:seed": "mysql -u root dbms_project < ../sql/seed.sql"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "jwt",
+    "socket.io",
+    "rbac"
+  ],
+  "author": "Enterprise PMS",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.22.2",
+    "socket.io": "^4.8.3"
+  }
+}
